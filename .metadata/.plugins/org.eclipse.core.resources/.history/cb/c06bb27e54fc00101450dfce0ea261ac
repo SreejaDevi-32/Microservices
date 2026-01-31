@@ -1,0 +1,19 @@
+spring:
+    application:
+        name: commonlib
+    datasource:
+        url: jdbc:mysql://localhost:3306/telecom
+        username: root
+        password: Sreeja@123
+        driver-class-name: com.mysql.cj.jdbc.Driver
+        
+    jpa:
+        hibernate:
+            ddl-auto: update
+        show-sql: true
+
+security:
+  aes:
+    key : Yx3EJ6mZy2RZx9ZpXr7z7Y6Q8x+5NQq4uH1ZpZx4aWk=
+    
+

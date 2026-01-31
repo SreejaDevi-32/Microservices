@@ -1,0 +1,5 @@
+package com.virtusa.telecom.utility.commonlib;
+
+public class AesEncryptionUtil {
+
+}

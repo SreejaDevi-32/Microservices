@@ -1,0 +1,5 @@
+package com.virtusa.telecom.user.user_service.entity;
+
+public class User {
+
+}

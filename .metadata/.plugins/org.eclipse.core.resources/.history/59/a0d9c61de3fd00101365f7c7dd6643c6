@@ -1,0 +1,15 @@
+package com.virtusa.telecom.plans.plan_service.service;
+
+import java.math.BigDecimal;
+
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.Pageable;
+
+import com.virtusa.telecom.plans.plan_service.dto.PlanResponse;
+
+public interface PlanService {
+	
+	public Page<PlanResponse> searchPlans(
+			String type, BigDecimal minPrice, BigDecimal maxPrice,Integer dataLimit, Pageable pageable);
+
+}

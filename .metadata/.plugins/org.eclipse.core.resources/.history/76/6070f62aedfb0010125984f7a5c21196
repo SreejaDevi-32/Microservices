@@ -1,0 +1,14 @@
+package com.virtusa.telecom.user.user_service.dto;
+
+import lombok.Data;
+
+@Data
+public class UserRegistrationRequest {
+	
+	private String firstName;
+	private String lastName;
+	private String email;
+	private String phoneNumber;
+	private String password;
+
+}

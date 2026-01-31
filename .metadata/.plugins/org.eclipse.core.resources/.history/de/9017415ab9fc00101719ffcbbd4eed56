@@ -1,0 +1,9 @@
+package com.virtusa.telecom.plans.plan_service.service;
+
+import java.math.BigDecimal;
+
+public interface PlanService {
+	
+	public List<PlanResponse> searchPlans(String type,BigDecimal minPrice, BigDecimal maxPrice, Integer data);
+
+}

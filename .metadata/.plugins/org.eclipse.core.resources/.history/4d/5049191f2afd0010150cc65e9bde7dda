@@ -1,0 +1,22 @@
+package com.virtusa.telecom.plans.plan_service.service;
+
+import java.math.BigDecimal;
+
+import org.springframework.data.domain.Page;
+import org.springframework.stereotype.Service;
+
+import com.virtusa.telecom.plans.plan_service.dto.PlanResponse;
+
+import lombok.RequiredArgsConstructor;
+
+@Service
+@RequiredArgsConstructor
+public class PlanServiceImpl implements PlanService{
+
+	@Override
+	public Page<PlanResponse> searchPlans(String type, BigDecimal minPrice, BigDecimal maxPrice, Integer data) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

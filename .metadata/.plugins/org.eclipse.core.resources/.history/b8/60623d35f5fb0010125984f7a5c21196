@@ -1,0 +1,55 @@
+package com.virtusa.telecom.user.user_service.service;
+
+import com.virtusa.telecom.user.user_service.dto.UserRegistrationRequest;
+import com.virtusa.telecom.user.user_service.entity.User;
+import com.virtusa.telecom.user.user_service.repository.UserRepository;
+
+public class UserServiceImpl {
+	/*
+	public final UserRepository userRepo;
+	public final AesEncryptionUtil aesUtil;
+
+	@Override
+	public User registerUser(UserRegistrationRequest request) {
+
+	    if (UserRepository.existsByEmailEncrypted( 
+
+	            aesUtil.encrypt(request.getEmail()))) { 
+
+	        throw new DuplicateUserException(); 
+
+	    } 
+
+	  
+
+	    User user = new User(); 
+
+	    user.setFirstNameEncrypted(aesUtil.encrypt(request.getFirstName())); 
+
+	    user.setLastNameEncrypted(aesUtil.encrypt(request.getLastName())); 
+
+	    user.setEmailEncrypted(aesUtil.encrypt(request.getEmail())); 
+
+	    user.setPhoneEncrypted(aesUtil.encrypt(request.getPhoneNumber())); 
+
+	    user.setPasswordHash(passwordEncoder.encode(request.getPassword())); 
+
+	    user.setActive(false); 
+
+	    user.setCreatedAt(LocalDateTime.now()); 
+
+	  
+
+	    userRepository.save(user); 
+
+	  
+
+	    notificationProducer.publishUserRegisteredEvent(user); 
+
+	  
+
+	    return user; 
+	}
+	*/
+
+}

@@ -1,0 +1,24 @@
+package com.virtusa.telecom.plans.plan_service.dto;
+
+import java.math.BigDecimal;
+import java.util.List;
+
+import com.virtusa.telecom.plans.plan_service.systemconstants.PlanType;
+
+import lombok.AllArgsConstructor;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
+
+@Getter @Setter @NoArgsConstructor @AllArgsConstructor
+public class CreatePlanRequest {
+
+    private String name;
+    private PlanType type;
+    private BigDecimal price;
+    private Integer dataLimitGb;
+    private List<String> features;
+    private Boolean active;
+
+    // getters & setters
+}

@@ -1,0 +1,5 @@
+package com.virtusa.telecom.user.user_service.service;
+
+public class UserServiceImpl {
+
+}

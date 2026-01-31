@@ -1,0 +1,11 @@
+aes:
+  encryption:
+    key: k4G4pZB+9m5j4yD2zW8QyWcJ1xA4m0F5z7KXbLrR9kA=
+
+spring:
+    application:
+        name: commonlib
+
+
+    
+

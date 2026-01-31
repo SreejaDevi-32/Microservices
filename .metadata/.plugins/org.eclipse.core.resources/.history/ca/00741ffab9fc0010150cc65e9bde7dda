@@ -1,0 +1,5 @@
+package com.virtusa.telecom.plans.plan_service.service;
+
+public class PlanServiceImpl {
+
+}

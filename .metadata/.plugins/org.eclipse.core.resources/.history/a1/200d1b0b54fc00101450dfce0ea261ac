@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: commonlib
+
+security:
+  aes:
+    key : Yx3EJ6mZy2RZx9ZpXr7z7Y6Q8x+5NQq4uH1ZpZx4aWk=

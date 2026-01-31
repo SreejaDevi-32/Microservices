@@ -1,0 +1,36 @@
+server:
+    port: 8082
+    
+app:
+  pagination:
+    default-size: 10
+    max-size: 50
+    default-sort:
+      field: name
+      direction: asc
+      
+aes:
+  encryption:
+    key: k4G4pZB+9m5j4yD2zW8QyWcJ1xA4m0F5z7KXbLrR9kA=
+
+spring:
+    application:
+        name: plan-service
+    datasource:
+        url: jdbc:mysql://localhost:3306/telecom
+        username: root
+        password: Sreeja@123
+        driver-class-name: com.mysql.cj.jdbc.Driver
+        
+    jpa:
+        hibernate:
+            ddl-auto: update
+        show-sql: true
+
+
+    
+    
+
+
+    
+    
